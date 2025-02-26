@@ -1,3 +1,0 @@
-<launch>
-  <node name="yolo_detection" pkg="yolo_pkg" type="yolo_main.py" output="screen"/>
-</launch>
